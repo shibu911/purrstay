@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shibu911.github.io/purrstay/sitemap.xml
