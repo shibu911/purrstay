@@ -14,3 +14,7 @@ Prices are labelled estimates, modelled from national ranges, not surveyed town 
 - Find everything: https://shibu911.github.io/purrstay/#find
 - Lost cat help: https://shibu911.github.io/purrstay/#lost
 - FAQ: https://shibu911.github.io/purrstay/#faq
+- Towns hub: https://shibu911.github.io/purrstay/towns/
+- London: https://shibu911.github.io/purrstay/towns/london.html
+- Full text for AI: https://shibu911.github.io/purrstay/llms-full.txt
+Updated: 2026-12-13
