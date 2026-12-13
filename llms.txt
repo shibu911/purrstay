@@ -18,3 +18,5 @@ Prices are labelled estimates, modelled from national ranges, not surveyed town 
 - London: https://shibu911.github.io/purrstay/towns/london.html
 - Full text for AI: https://shibu911.github.io/purrstay/llms-full.txt
 Updated: 2026-12-13
+- Guides hub: https://shibu911.github.io/purrstay/guides/
+- All 350 town pages and 171 guide pages live 2026-12-13, sitemap 524 urls.
