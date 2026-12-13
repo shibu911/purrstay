@@ -1,6 +1,6 @@
 # PurrStay llms full
 
-Entity: PurrStay, cat boarding sitters groomers directory, 350 UK towns, 171 guides, 32 breeds, 6 calculators, 4 games.
+Entity: PurrStay, cat boarding sitters groomers directory, 350 UK towns, 175 guides, 32 breeds, 6 calculators, 4 games.
 Live: https://shibu911.github.io/purrstay/
 Prices: labelled estimates, modelled national ranges, not surveyed town by town. No verified listings yet. Reviews never invented. Book direct, no booking fee.
 Updated: 2026-12-13
@@ -1215,3 +1215,83 @@ https://shibu911.github.io/purrstay/guides/why-your-cat-wakes-you-at-3am-and-how
 https://shibu911.github.io/purrstay/guides/windows-and-balconies-stopping-falls-from-open-windows.html
 https://shibu911.github.io/purrstay/guides/worms-in-cats-the-signs-the-types-and-treatment-that-works.html
 https://shibu911.github.io/purrstay/guides/your-cats-vet-records-what-to-keep-copy-and-hand-over.html
+
+Breeds hub https://shibu911.github.io/purrstay/breeds/
+https://shibu911.github.io/purrstay/breeds/abyssinian.html
+https://shibu911.github.io/purrstay/breeds/american-shorthair.html
+https://shibu911.github.io/purrstay/breeds/balinese.html
+https://shibu911.github.io/purrstay/breeds/bengal.html
+https://shibu911.github.io/purrstay/breeds/birman.html
+https://shibu911.github.io/purrstay/breeds/bombay.html
+https://shibu911.github.io/purrstay/breeds/british-shorthair.html
+https://shibu911.github.io/purrstay/breeds/burmese.html
+https://shibu911.github.io/purrstay/breeds/chartreux.html
+https://shibu911.github.io/purrstay/breeds/cornish-rex.html
+https://shibu911.github.io/purrstay/breeds/devon-rex.html
+https://shibu911.github.io/purrstay/breeds/egyptian-mau.html
+https://shibu911.github.io/purrstay/breeds/exotic-shorthair.html
+https://shibu911.github.io/purrstay/breeds/himalayan.html
+https://shibu911.github.io/purrstay/breeds/korat.html
+https://shibu911.github.io/purrstay/breeds/maine-coon.html
+https://shibu911.github.io/purrstay/breeds/manx.html
+https://shibu911.github.io/purrstay/breeds/norwegian-forest-cat.html
+https://shibu911.github.io/purrstay/breeds/ocicat.html
+https://shibu911.github.io/purrstay/breeds/oriental-shorthair.html
+https://shibu911.github.io/purrstay/breeds/persian.html
+https://shibu911.github.io/purrstay/breeds/ragdoll.html
+https://shibu911.github.io/purrstay/breeds/russian-blue.html
+https://shibu911.github.io/purrstay/breeds/scottish-fold.html
+https://shibu911.github.io/purrstay/breeds/selkirk-rex.html
+https://shibu911.github.io/purrstay/breeds/siamese.html
+https://shibu911.github.io/purrstay/breeds/siberian.html
+https://shibu911.github.io/purrstay/breeds/singapura.html
+https://shibu911.github.io/purrstay/breeds/snowshoe.html
+https://shibu911.github.io/purrstay/breeds/sphynx.html
+https://shibu911.github.io/purrstay/breeds/tonkinese.html
+https://shibu911.github.io/purrstay/breeds/turkish-angora.html
+
+Services https://shibu911.github.io/purrstay/services/
+https://shibu911.github.io/purrstay/services/cat-boarding.html
+https://shibu911.github.io/purrstay/services/cat-groomers.html
+https://shibu911.github.io/purrstay/services/cat-prices.html
+https://shibu911.github.io/purrstay/services/cat-sitters.html
+https://shibu911.github.io/purrstay/services/catteries.html
+https://shibu911.github.io/purrstay/services/lost-cat-help.html
+
+Tools https://shibu911.github.io/purrstay/tools/
+
+
+
+
+
+
+
+
+
+
+
+Tools https://shibu911.github.io/purrstay/tools/
+https://shibu911.github.io/purrstay/tools/boarding-cost-calculator.html
+https://shibu911.github.io/purrstay/tools/breed-match-quiz.html
+https://shibu911.github.io/purrstay/tools/cat-age-calculator.html
+https://shibu911.github.io/purrstay/tools/cat-name-generator.html
+https://shibu911.github.io/purrstay/tools/daily-cat-puzzle.html
+https://shibu911.github.io/purrstay/tools/food-portion-calculator.html
+https://shibu911.github.io/purrstay/tools/grooming-price-calculator.html
+https://shibu911.github.io/purrstay/tools/guess-the-breed.html
+https://shibu911.github.io/purrstay/tools/holiday-care-calculator.html
+https://shibu911.github.io/purrstay/tools/kitten-weight-calculator.html
+
+Regions https://shibu911.github.io/purrstay/regions/
+https://shibu911.github.io/purrstay/regions/england.html
+https://shibu911.github.io/purrstay/regions/northern-ireland.html
+https://shibu911.github.io/purrstay/regions/scotland.html
+https://shibu911.github.io/purrstay/regions/wales.html
+
+About https://shibu911.github.io/purrstay/about/
+https://shibu911.github.io/purrstay/about/about.html
+https://shibu911.github.io/purrstay/about/accessibility.html
+https://shibu911.github.io/purrstay/about/contact.html
+https://shibu911.github.io/purrstay/about/how-we-check.html
+https://shibu911.github.io/purrstay/about/price-method.html
+https://shibu911.github.io/purrstay/about/privacy.html
