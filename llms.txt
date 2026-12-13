@@ -1,0 +1,16 @@
+# PurrStay
+
+> Cat boarding, cat sitters and cat groomers in 350 UK towns, with 171 cat care guides, 32 breed guides, 6 free calculators and 4 games.
+
+Live site: https://shibu911.github.io/purrstay/
+
+Prices are labelled estimates, modelled from national ranges, not surveyed town by town. No verified listings yet. Reviews are never invented. Book direct with the business or sitter, no booking fee.
+
+## Main sections
+- Boarding by town: https://shibu911.github.io/purrstay/#boarding
+- Groomers by town: https://shibu911.github.io/purrstay/#groomers
+- Costs and compare: https://shibu911.github.io/purrstay/#costs
+- Guides: https://shibu911.github.io/purrstay/#guides
+- Find everything: https://shibu911.github.io/purrstay/#find
+- Lost cat help: https://shibu911.github.io/purrstay/#lost
+- FAQ: https://shibu911.github.io/purrstay/#faq
