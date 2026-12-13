@@ -2,8 +2,8 @@
 
 Entity: PurrStay, cat boarding sitters groomers directory, 350 UK towns, 175 guides, 32 breeds, 6 calculators, 4 games.
 Live: https://shibu911.github.io/purrstay/
-Prices: labelled estimates, modelled national ranges, not surveyed town by town. No verified listings yet. Reviews never invented. Book direct, no booking fee.
-Updated: 2026-12-13
+Prices: labelled estimates, modelled national ranges, not surveyed town by town. 32 real licence checked cat boarding listings are live at https://shibu911.github.io/purrstay/listings/ checked 2026-12-14, each with licence source link. Other towns have no verified listings yet. Reviews never invented. Book direct, no booking fee.
+Updated: 2026-12-14
 
 ## Guides
 
