@@ -1,1 +1,97 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>PurrStay admin check</title><style>body{font-family:system-ui,sans-serif;background:#E8DCC8;color:#3B2A1E;margin:0}main{max-width:900px;margin:auto;padding:24px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.card{background:#fff8ec;border-radius:16px;padding:18px}b{font-size:28px}a{color:#7a4a12}</style></head><body><main><h1>PurrStay admin check</h1><p>Read only status. No login, no secrets, no edit buttons.</p><div class="grid"><div class="card"><b>912</b><p>Sitemap urls</p></div><div class="card"><b>319</b><p>Real verified listings</p></div><div class="card"><b>350</b><p>Towns</p></div><div class="card"><b>175</b><p>Guides</p></div><div class="card"><b>0</b><p>Google indexed yet</p></div><div class="card"><b>Live</b><p>GitHub Pages</p></div></div><div class="card"><h2>Check</h2><p><a href="../">Home</a> · <a href="../listings/">Listings</a> · <a href="../sitemap.xml">Sitemap</a> · <a href="../llms.txt">llms</a> · <a href="../robots.txt">robots</a></p><p>Next: push 319 listings phase (Tameside 8) via Shibu Windows Chrome only, then verify live 319. Built locally 2026-12-16 11:53 Dhaka, push queued. Live was 268 verified at last check, 319 zip supersedes 311 zip.</p><p>Blocker: Search Console verified access.</p></div></main></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PurrStay admin check</title>
+<link rel="icon" href="../assets/purr.webp">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#E8DCC8;color:#3B2A1E;margin:0;line-height:1.55}
+a{color:#7A4A12}img{max-width:100%}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header.site{position:sticky;top:0;background:#FFF8EC;border-bottom:1px solid #D8C3A5;z-index:20}
+header.site .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#3B2A1E;text-decoration:none;margin-right:auto}
+.logo img{width:40px;height:48px;object-fit:cover;border-radius:50%}
+nav.main{display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{color:#3B2A1E;text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600}
+nav.main a:hover{background:#E8DCC8}
+section{padding:44px 0}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 0 14px}
+h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 8px}
+.lead{font-size:18px;max-width:680px;margin:0 0 20px}
+.sub{color:#6B5138;margin:0 0 20px;max-width:720px}
+.hero{padding:52px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.5fr .7fr;gap:28px;align-items:center}
+.hero-cat{width:210px;height:258px;object-fit:cover;border-radius:24px;justify-self:center;background:#FFF8EC}
+.search{display:flex;gap:10px;max-width:640px}
+.search input{flex:1;min-width:0;padding:14px 16px;font-size:17px;border:1px solid #C9A97E;border-radius:14px;background:#FFFDF8;color:#3B2A1E}
+.btn{display:inline-block;background:#7A4A12;color:#fff;padding:13px 20px;border-radius:14px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:16px;min-height:48px}
+.btn2{background:#FFF8EC;color:#7A4A12;border:1px solid #C9A97E}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.stat{background:#FFF8EC;border:1px solid #D8C3A5;border-radius:14px;padding:10px 16px}
+.stat b{font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:#FFF8EC;border:1px solid #D8C3A5;border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card h3 a{color:#3B2A1E;text-decoration:none}
+.card p{margin:4px 0;color:#6B5138}
+.pill{display:inline-block;background:#E8DCC8;border-radius:999px;padding:2px 10px;margin:2px 2px 2px 0;font-size:13px;color:#3B2A1E}
+.price{font-weight:700;color:#3B2A1E}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{background:#FFF8EC;border:1px solid #D8C3A5;border-radius:999px;padding:9px 16px;text-decoration:none;color:#3B2A1E;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+table{width:100%;border-collapse:collapse;background:#FFF8EC;border:1px solid #D8C3A5;border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid #E3C9A3}
+th{background:#E3C9A3}
+tr:last-child td{border-bottom:0}
+details{background:#FFF8EC;border:1px solid #D8C3A5;border-radius:14px;padding:16px 18px;margin:10px 0}
+summary{font-weight:700;cursor:pointer;min-height:28px}
+footer.site{border-top:1px solid #D8C3A5;padding:28px 0 90px;color:#6B5138;background:#FFF8EC}
+footer.site a{margin-right:14px}
+.ask{position:fixed;right:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:8px;background:#7A4A12;color:#fff;border:0;border-radius:999px;padding:8px 16px 8px 8px;font-weight:700;cursor:pointer;min-height:52px;box-shadow:0 4px 14px rgba(59,42,30,.25)}
+.ask img{width:36px;height:36px;object-fit:cover;border-radius:50%}
+.chat{position:fixed;right:16px;bottom:80px;z-index:30;width:min(340px,calc(100vw - 32px));background:#FFFDF8;border:1px solid #C9A97E;border-radius:18px;padding:16px;display:none}
+.chat.open{display:block}
+.chat .log{max-height:240px;overflow:auto;margin:10px 0}
+.chat .msg{background:#E8DCC8;border-radius:12px;padding:10px 12px;margin:8px 0}
+.chat form{display:flex;gap:8px}
+.chat input{flex:1;min-width:0;padding:11px;border:1px solid #C9A97E;border-radius:12px}
+:focus-visible{outline:3px solid #B96A1B;outline-offset:2px}
+@media(max-width:720px){
+ .hero-grid{grid-template-columns:1fr}.hero-cat{width:150px;height:184px}
+ header.site .wrap{flex-wrap:wrap;padding-top:8px;padding-bottom:8px;gap:6px}
+ nav.main{order:2;width:100%;flex-wrap:nowrap}nav.main a{padding:9px 7px;font-size:15px}
+ .search{flex-direction:column}.search .btn{text-align:center}
+ section{padding:32px 0}th,td{padding:11px 12px}
+}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.grid2 .card b{font-size:30px;display:block}
+</style></head><body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../"><img src="../assets/purr.webp" alt="Purr, the smiling ginger cat">PurrStay</a>
+<nav class="main" aria-label="Main">
+<a href="../listings/">Listings</a><a href="../towns/">Towns</a>
+<a href="../#prices">Prices</a><a href="../guides/">Guides</a><a href="../#find">Find</a>
+</nav></div></header>
+<main><section><div class="wrap">
+<h1>PurrStay admin check</h1>
+<p class="sub">Read only status. No login, no secrets, no edit buttons.</p>
+<div class="grid2">
+<div class="card"><b>912</b>Sitemap urls</div>
+<div class="card"><b>319</b>Real verified listings</div>
+<div class="card"><b>350</b>Towns</div>
+<div class="card"><b>175</b>Guides</div>
+<div class="card"><b>Live</b>GitHub Pages</div>
+</div>
+<div class="card" style="margin-top:14px"><h2>Check</h2>
+<p><a href="../">Home</a> · <a href="../listings/">Listings</a> · <a href="../towns/">Towns</a> · <a href="../guides/">Guides</a> · <a href="../sitemap.xml">Sitemap</a> · <a href="../llms.txt">llms</a> · <a href="../robots.txt">robots</a></p>
+<p>Simple website build prepared locally 2026-12-16, held for changes before push.</p>
+<p>Blocker: Search Console verified access.</p></div>
+</div></section></main>
+<footer class="site"><div class="wrap">
+<p><strong>PurrStay</strong> · 319 real, licence checked listings · 350 towns · 175 guides · Book direct, no booking fee.</p>
+<p><a href="../listings/">Listings</a><a href="../towns/">Towns</a><a href="../guides/">Guides</a><a href="../about/">About</a><a href="../about/contact.html">Contact</a></p>
+<p>Prices are labelled estimates unless a listing shows its own published price. No ratings or reviews are invented.</p>
+</div></footer>
+</body></html>
