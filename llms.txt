@@ -4,7 +4,7 @@
 
 Live site: https://shibu911.github.io/purrstay/
 
-Prices are labelled estimates, modelled from national ranges, not surveyed town by town. 530 real licence checked cat boarding listings are live at https://shibu911.github.io/purrstay/listings/ checked 14 to 17 December 2026, each with licence source link. 446 in England, 37 in Scotland, 28 in Wales and 19 in Northern Ireland. Other towns have no verified listings yet. Reviews are never invented. Book direct with the business or sitter, no booking fee.
+Prices are labelled estimates, modelled from national ranges, not surveyed town by town. 604 real licence checked cat boarding listings are live at https://shibu911.github.io/purrstay/listings/ checked 14 to 17 December 2026, each with licence source link. 520 in England, 37 in Scotland, 28 in Wales and 19 in Northern Ireland. Other towns have no verified listings yet. Reviews are never invented. Book direct with the business or sitter, no booking fee.
 
 ## Main sections
 - Boarding by town: https://shibu911.github.io/purrstay/#boarding
@@ -19,7 +19,7 @@ Prices are labelled estimates, modelled from national ranges, not surveyed town 
 - Full text for AI: https://shibu911.github.io/purrstay/llms-full.txt
 Updated: 2026-12-14
 - Guides hub: https://shibu911.github.io/purrstay/guides/
-- All 350 town pages and 175 guide pages live 2026-12-13, sitemap 1123 urls.
+- All 350 town pages and 175 guide pages live 2026-12-13, sitemap 1197 urls.
 
 Breeds hub https://shibu911.github.io/purrstay/breeds/
 https://shibu911.github.io/purrstay/breeds/abyssinian.html
