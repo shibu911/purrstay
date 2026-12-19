@@ -2,7 +2,7 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>PurrStay admin panel</title>
+<title>Catnest admin panel</title>
 <link rel="icon" href="../assets/purr.webp">
 <style>
 *{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#E8DCC8;color:#3B2A1E;margin:0;line-height:1.5}
@@ -29,20 +29,20 @@ textarea{width:100%;min-height:110px;padding:14px;border:1px solid #C9A97E;borde
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
 @media(max-width:640px){.wrap{padding:0 12px 40px}header .wrap{align-items:flex-start}.stat b{font-size:26px}}
 </style></head><body>
-<header><div class="wrap"><img src="../assets/purr.webp" alt="PurrStay cat"><div><h1>PurrStay admin panel</h1><p class="sub">Read only dashboard. Editing stays through edith and GitHub. No secrets here.</p></div></div></header>
+<header><div class="wrap"><img src="../assets/purr.webp" alt="Catnest cat"><div><h1>Catnest admin panel</h1><p class="sub">Read only dashboard. Editing stays through edith and GitHub. No secrets here.</p></div></div></header>
 <main class="wrap">
 <section><h2>Live stats</h2><div class="stats">
-<div class="stat"><b>920</b><span>real verified listings</span></div>
+<div class="stat"><b>927</b><span>real verified listings</span></div>
 <div class="stat"><b>829</b><span>England</span></div>
 <div class="stat"><b>40</b><span>Scotland</span></div>
 <div class="stat"><b>32</b><span>Wales</span></div>
 <div class="stat"><b>19</b><span>Northern Ireland</span></div>
 <div class="stat"><b>350</b><span>town pages</span></div>
 <div class="stat"><b>175</b><span>guide pages</span></div>
-<div class="stat"><b>1513</b><span>sitemap URLs</span></div>
+<div class="stat"><b>1520</b><span>sitemap URLs</span></div>
 </div>
 <div class="bar" aria-label="Listings by region"><i class="eng"></i><i class="sco"></i><i class="wal"></i><i class="ni"></i></div>
-<p class="muted">England 829 · Scotland 40 · Wales 32 · Northern Ireland 19 · Total 920</p></section>
+<p class="muted">England 836 · Scotland 40 · Wales 32 · Northern Ireland 19 · Total 927</p></section>
 
 <section><h2>Quick links</h2><div class="links">
 <a href="../">Home</a><a href="../listings/">Listings</a><a href="../guides/">Guides</a><a href="../towns/">Towns</a>
@@ -53,22 +53,22 @@ textarea{width:100%;min-height:110px;padding:14px;border:1px solid #C9A97E;borde
 <section><h2>Health check</h2><div class="card">
 <p id="health" aria-live="polite">Checking live files…</p>
 <button class="btn" id="recheck" type="button">Run check again</button>
-<p class="muted">Fetches sitemap.xml and llms.txt from this site and compares counts with 1513 URLs and 920 listings.</p>
+<p class="muted">Fetches sitemap.xml and llms.txt from this site and compares counts with 1520 URLs and 927 listings.</p>
 </div></section>
 
 <section><h2>Push queue note</h2><div class="card">
-<p><strong>Live now:</strong> 856 listings. <strong>Queued to push:</strong> 920 listings, sitemap 1513 (64 new listings not live yet).</p>
+<p><strong>Live now:</strong> 920 listings, sitemap 1513, verified 19 Dec 2026. <strong>Queued to push:</strong> 7 new West Lancashire listings checked 19 Dec 2026 (local 927, sitemap 1520) awaiting Shibu Windows Chrome, plus this admin update. Nothing pushed from cloud.</p>
 <p class="muted">Hourly phases build locally on the PawStay copy base. Push only through Shibu Windows Chrome, never cloud, never a login card. Write a note below for this browser only, it does not send anywhere.</p>
 <textarea id="note" placeholder="Push queue note for this browser"></textarea>
 <p><button class="btn" id="savenote" type="button">Save note on this device</button> <span id="notesaved" class="muted"></span></p>
 </div></section>
 
-<section><h2>All 920 listings</h2>
+<section><h2>All 927 listings</h2>
 <div class="controls">
 <input id="q" type="search" placeholder="Search name, area or slug" aria-label="Search listings">
 <select id="region" aria-label="Filter by region"><option value="">All regions</option><option>England</option><option>Scotland</option><option>Wales</option><option>Northern Ireland</option></select>
 </div>
-<p id="count" aria-live="polite">920 listings shown</p>
+<p id="count" aria-live="polite">927 listings shown</p>
 <div class="tablewrap"><table><thead><tr><th>#</th><th>Name</th><th>Area</th><th>Region</th><th>Checked</th><th>Price</th></tr></thead>
 <tbody id="rows">
 <tr data-region="England" data-search="england 3c’s boarding cattery blackwater, camberley £21 per day 3cs-boarding-cattery.html"><td>1</td><td><a href="../listings/3cs-boarding-cattery.html">3C’s Boarding Cattery</a></td><td>Blackwater, Camberley</td><td>England</td><td>14 Dec 2026</td><td>£21 per day</td></tr>
@@ -990,7 +990,7 @@ textarea{width:100%;min-height:110px;padding:14px;border:1px solid #C9A97E;borde
 <tr data-region="England" data-search="england leburnick boarding kennels and cattery lawhitton rural, cornwall check with business leburnick-boarding-kennels-and-cattery-lawhitton.html"><td>917</td><td><a href="../listings/leburnick-boarding-kennels-and-cattery-lawhitton.html">Leburnick Boarding Kennels And Cattery</a></td><td>Lawhitton Rural, Cornwall</td><td>England</td><td>18 Dec 2026</td><td>Check with business</td></tr>
 <tr data-region="England" data-search="england nawt cornwall centre hayle, cornwall check with business nawt-cornwall-centre-hayle.html"><td>918</td><td><a href="../listings/nawt-cornwall-centre-hayle.html">NAWT Cornwall Centre</a></td><td>Hayle, Cornwall</td><td>England</td><td>18 Dec 2026</td><td>Check with business</td></tr>
 <tr data-region="England" data-search="england yeovale kennels st. stephen-in-brannel, cornwall check with business yeovale-kennels-st-stephen-in-brannel.html"><td>919</td><td><a href="../listings/yeovale-kennels-st-stephen-in-brannel.html">Yeovale Kennels</a></td><td>St. Stephen-in-Brannel, Cornwall</td><td>England</td><td>18 Dec 2026</td><td>Check with business</td></tr>
-<tr data-region="England" data-search="england the cats whiskers mid devon, devon check with business the-cats-whiskers-mid-devon.html"><td>920</td><td><a href="../listings/the-cats-whiskers-mid-devon.html">The Cats Whiskers</a></td><td>Mid Devon, Devon</td><td>England</td><td>18 Dec 2026</td><td>Check with business</td></tr>
+<tr data-region="England" data-search="england the cats whiskers mid devon, devon check with business the-cats-whiskers-mid-devon.html"><td>920</td><td><a href="../listings/the-cats-whiskers-mid-devon.html">The Cats Whiskers</a></td><td>Mid Devon, Devon</td><td>England</td><td>18 Dec 2026</td><td>Check with business</td></tr><tr data-region="England" data-search="england platinum cat hotel lathom, lancashire check with business platinum-cat-hotel-lathom.html"><td>921</td><td><a href="../listings/platinum-cat-hotel-lathom.html">Platinum Cat Hotel</a></td><td>Lathom, Lancashire</td><td>England</td><td>19 Dec 2026</td><td>Check with business</td></tr><tr data-region="England" data-search="england carr moss kennels halsall, lancashire check with business carr-moss-kennels-halsall.html"><td>922</td><td><a href="../listings/carr-moss-kennels-halsall.html">Carr Moss Kennels</a></td><td>Halsall, Lancashire</td><td>England</td><td>19 Dec 2026</td><td>Check with business</td></tr><tr data-region="England" data-search="england woodbine cottage cattery aughton, lancashire check with business woodbine-cottage-cattery-aughton.html"><td>923</td><td><a href="../listings/woodbine-cottage-cattery-aughton.html">Woodbine Cottage Cattery</a></td><td>Aughton, Lancashire</td><td>England</td><td>19 Dec 2026</td><td>Check with business</td></tr><tr data-region="England" data-search="england acorn cattery halsall, lancashire check with business acorn-cattery-halsall.html"><td>924</td><td><a href="../listings/acorn-cattery-halsall.html">Acorn Cattery</a></td><td>Halsall, Lancashire</td><td>England</td><td>19 Dec 2026</td><td>Check with business</td></tr><tr data-region="England" data-search="england qualco kennels lathom, lancashire check with business qualco-kennels-lathom.html"><td>925</td><td><a href="../listings/qualco-kennels-lathom.html">Qualco Kennels</a></td><td>Lathom, Lancashire</td><td>England</td><td>19 Dec 2026</td><td>Check with business</td></tr><tr data-region="England" data-search="england paws with us simonswood, lancashire check with business paws-with-us-simonswood.html"><td>926</td><td><a href="../listings/paws-with-us-simonswood.html">Paws With Us</a></td><td>Simonswood, Lancashire</td><td>England</td><td>19 Dec 2026</td><td>Check with business</td></tr><tr data-region="England" data-search="england woodlands pet hotel holmeswood, lancashire check with business woodlands-pet-hotel-holmeswood.html"><td>927</td><td><a href="../listings/woodlands-pet-hotel-holmeswood.html">Woodlands Pet Hotel</a></td><td>Holmeswood, Lancashire</td><td>England</td><td>19 Dec 2026</td><td>Check with business</td></tr>
 </tbody></table></div>
 <p class="muted">Region is taken from the four region pages, so filter counts match the live totals above.</p>
 </section>
@@ -1014,10 +1014,10 @@ function health(){
     fetch('../llms.txt',{cache:'no-store'}).then(function(r){return r.text();})
   ]).then(function(parts){
     var urls=(parts[0].match(/<loc>/g)||[]).length;
-    var has920=parts[1].indexOf('920')>-1, has1513=parts[1].indexOf('1513')>-1;
-    var ok=urls===1513&&has920&&has1513;
+    var has927=parts[1].indexOf('927')>-1, has1520=parts[1].indexOf('1520')>-1;
+    var ok=urls===1520&&has927&&has1520;
     el.innerHTML=(ok?'<span class="ok">Match.</span> ':'<span class="bad">Check needed.</span> ')+
-      'Sitemap URLs found: '+urls+' (expected 1513). llms.txt mentions 920: '+(has920?'yes':'no')+', 1513: '+(has1513?'yes':'no')+'.';
+      'Sitemap URLs found: '+urls+' (expected 1520). llms.txt mentions 927: '+(has927?'yes':'no')+', 1520: '+(has1520?'yes':'no')+'.';
   }).catch(function(e){ el.innerHTML='<span class="bad">Health check failed.</span> '+e.message; });
 }
 document.getElementById('recheck').addEventListener('click',health); health();
