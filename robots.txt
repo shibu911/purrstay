@@ -22,4 +22,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://shibu911.github.io/purrstay/sitemap.xml
+Sitemap: https://purrstay.vercel.app/sitemap.xml

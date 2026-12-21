@@ -2,71 +2,69 @@
 
 > Cat boarding, cat sitters and cat groomers in 350 UK towns, with 175 cat care guides, 32 breed guides, 6 free calculators and 4 games.
 
-Live site: https://shibu911.github.io/purrstay/
+Live site: https://purrstay.vercel.app/
 
-Prices are labelled estimates, modelled from national ranges, not surveyed town by town. 936 real licence checked cat boarding listings are listed at https://shibu911.github.io/purrstay/listings/ checked 14 to 20 December 2026, each with licence source link. 845 in England, 40 in Scotland, 32 in Wales and 19 in Northern Ireland. Other towns have no verified listings yet. Reviews are never invented. Book direct with the business or sitter, no booking fee.
+Prices are labelled estimates, modelled from national ranges, not surveyed town by town. 942 real licence checked cat boarding listings are listed at https://purrstay.vercel.app/listings/ checked 14 to 21 December 2026, each with licence source link. 851 in England, 40 in Scotland, 32 in Wales and 19 in Northern Ireland. Other towns have no verified listings yet. Reviews are never invented. Book direct with the business or sitter, no booking fee.
 
 ## Main sections
-- Boarding by town: https://shibu911.github.io/purrstay/#boarding
-- Groomers by town: https://shibu911.github.io/purrstay/#groomers
-- Costs and compare: https://shibu911.github.io/purrstay/#costs
-- Guides: https://shibu911.github.io/purrstay/#guides
-- Find everything: https://shibu911.github.io/purrstay/#find
-- Lost cat help: https://shibu911.github.io/purrstay/#lost
-- FAQ: https://shibu911.github.io/purrstay/#faq
-- Towns hub: https://shibu911.github.io/purrstay/towns/
-- London: https://shibu911.github.io/purrstay/towns/london.html
-- Full text for AI: https://shibu911.github.io/purrstay/llms-full.txt
+- Boarding by town: https://purrstay.vercel.app/#boarding
+- Groomers by town: https://purrstay.vercel.app/#groomers
+- Costs and compare: https://purrstay.vercel.app/#costs
+- Guides: https://purrstay.vercel.app/#guides
+- Find everything: https://purrstay.vercel.app/#find
+- Lost cat help: https://purrstay.vercel.app/#lost
+- FAQ: https://purrstay.vercel.app/#faq
+- Towns hub: https://purrstay.vercel.app/towns/
+- London: https://purrstay.vercel.app/towns/london.html
+- Full text for AI: https://purrstay.vercel.app/llms-full.txt
 Updated: 2026-12-14
-- Guides hub: https://shibu911.github.io/purrstay/guides/
-- All 350 town pages and 175 guide pages live 2026-12-13, sitemap 1529 urls.
+- Guides hub: https://purrstay.vercel.app/guides/
+- All 350 town pages and 175 guide pages live 2026-12-13, sitemap 1535 urls.
 
-Breeds hub https://shibu911.github.io/purrstay/breeds/
-https://shibu911.github.io/purrstay/breeds/abyssinian.html
-https://shibu911.github.io/purrstay/breeds/american-shorthair.html
-https://shibu911.github.io/purrstay/breeds/balinese.html
-https://shibu911.github.io/purrstay/breeds/bengal.html
-https://shibu911.github.io/purrstay/breeds/birman.html
-https://shibu911.github.io/purrstay/breeds/bombay.html
-https://shibu911.github.io/purrstay/breeds/british-shorthair.html
-https://shibu911.github.io/purrstay/breeds/burmese.html
-https://shibu911.github.io/purrstay/breeds/chartreux.html
-https://shibu911.github.io/purrstay/breeds/cornish-rex.html
-https://shibu911.github.io/purrstay/breeds/devon-rex.html
-https://shibu911.github.io/purrstay/breeds/egyptian-mau.html
-https://shibu911.github.io/purrstay/breeds/exotic-shorthair.html
-https://shibu911.github.io/purrstay/breeds/himalayan.html
-https://shibu911.github.io/purrstay/breeds/korat.html
-https://shibu911.github.io/purrstay/breeds/maine-coon.html
-https://shibu911.github.io/purrstay/breeds/manx.html
-https://shibu911.github.io/purrstay/breeds/norwegian-forest-cat.html
-https://shibu911.github.io/purrstay/breeds/ocicat.html
-https://shibu911.github.io/purrstay/breeds/oriental-shorthair.html
-https://shibu911.github.io/purrstay/breeds/persian.html
-https://shibu911.github.io/purrstay/breeds/ragdoll.html
-https://shibu911.github.io/purrstay/breeds/russian-blue.html
-https://shibu911.github.io/purrstay/breeds/scottish-fold.html
-https://shibu911.github.io/purrstay/breeds/selkirk-rex.html
-https://shibu911.github.io/purrstay/breeds/siamese.html
-https://shibu911.github.io/purrstay/breeds/siberian.html
-https://shibu911.github.io/purrstay/breeds/singapura.html
-https://shibu911.github.io/purrstay/breeds/snowshoe.html
-https://shibu911.github.io/purrstay/breeds/sphynx.html
-https://shibu911.github.io/purrstay/breeds/tonkinese.html
-https://shibu911.github.io/purrstay/breeds/turkish-angora.html
+Breeds hub https://purrstay.vercel.app/breeds/
+https://purrstay.vercel.app/breeds/abyssinian.html
+https://purrstay.vercel.app/breeds/american-shorthair.html
+https://purrstay.vercel.app/breeds/balinese.html
+https://purrstay.vercel.app/breeds/bengal.html
+https://purrstay.vercel.app/breeds/birman.html
+https://purrstay.vercel.app/breeds/bombay.html
+https://purrstay.vercel.app/breeds/british-shorthair.html
+https://purrstay.vercel.app/breeds/burmese.html
+https://purrstay.vercel.app/breeds/chartreux.html
+https://purrstay.vercel.app/breeds/cornish-rex.html
+https://purrstay.vercel.app/breeds/devon-rex.html
+https://purrstay.vercel.app/breeds/egyptian-mau.html
+https://purrstay.vercel.app/breeds/exotic-shorthair.html
+https://purrstay.vercel.app/breeds/himalayan.html
+https://purrstay.vercel.app/breeds/korat.html
+https://purrstay.vercel.app/breeds/maine-coon.html
+https://purrstay.vercel.app/breeds/manx.html
+https://purrstay.vercel.app/breeds/norwegian-forest-cat.html
+https://purrstay.vercel.app/breeds/ocicat.html
+https://purrstay.vercel.app/breeds/oriental-shorthair.html
+https://purrstay.vercel.app/breeds/persian.html
+https://purrstay.vercel.app/breeds/ragdoll.html
+https://purrstay.vercel.app/breeds/russian-blue.html
+https://purrstay.vercel.app/breeds/scottish-fold.html
+https://purrstay.vercel.app/breeds/selkirk-rex.html
+https://purrstay.vercel.app/breeds/siamese.html
+https://purrstay.vercel.app/breeds/siberian.html
+https://purrstay.vercel.app/breeds/singapura.html
+https://purrstay.vercel.app/breeds/snowshoe.html
+https://purrstay.vercel.app/breeds/sphynx.html
+https://purrstay.vercel.app/breeds/tonkinese.html
+https://purrstay.vercel.app/breeds/turkish-angora.html
 
-Services https://shibu911.github.io/purrstay/services/
-https://shibu911.github.io/purrstay/services/cat-boarding.html
-https://shibu911.github.io/purrstay/services/cat-care-price-index.html
-https://shibu911.github.io/purrstay/services/cat-groomers.html
-https://shibu911.github.io/purrstay/services/cat-prices.html
-https://shibu911.github.io/purrstay/services/cat-sitters.html
-https://shibu911.github.io/purrstay/services/catteries.html
-https://shibu911.github.io/purrstay/services/lost-cat-help.html
+Services https://purrstay.vercel.app/services/
+https://purrstay.vercel.app/services/cat-boarding.html
+https://purrstay.vercel.app/services/cat-care-price-index.html
+https://purrstay.vercel.app/services/cat-groomers.html
+https://purrstay.vercel.app/services/cat-prices.html
+https://purrstay.vercel.app/services/cat-sitters.html
+https://purrstay.vercel.app/services/catteries.html
+https://purrstay.vercel.app/services/lost-cat-help.html
 
-Tools https://shibu911.github.io/purrstay/tools/
-
-
+Tools https://purrstay.vercel.app/tools/
 
 
 
@@ -76,28 +74,30 @@ Tools https://shibu911.github.io/purrstay/tools/
 
 
 
-Tools https://shibu911.github.io/purrstay/tools/
-https://shibu911.github.io/purrstay/tools/boarding-cost-calculator.html
-https://shibu911.github.io/purrstay/tools/breed-match-quiz.html
-https://shibu911.github.io/purrstay/tools/cat-age-calculator.html
-https://shibu911.github.io/purrstay/tools/cat-name-generator.html
-https://shibu911.github.io/purrstay/tools/daily-cat-puzzle.html
-https://shibu911.github.io/purrstay/tools/food-portion-calculator.html
-https://shibu911.github.io/purrstay/tools/grooming-price-calculator.html
-https://shibu911.github.io/purrstay/tools/guess-the-breed.html
-https://shibu911.github.io/purrstay/tools/holiday-care-calculator.html
-https://shibu911.github.io/purrstay/tools/kitten-weight-calculator.html
 
-Regions https://shibu911.github.io/purrstay/regions/
-https://shibu911.github.io/purrstay/regions/england.html
-https://shibu911.github.io/purrstay/regions/northern-ireland.html
-https://shibu911.github.io/purrstay/regions/scotland.html
-https://shibu911.github.io/purrstay/regions/wales.html
 
-About https://shibu911.github.io/purrstay/about/
-https://shibu911.github.io/purrstay/about/about-purrstay.html
-https://shibu911.github.io/purrstay/about/accessibility.html
-https://shibu911.github.io/purrstay/about/contact.html
-https://shibu911.github.io/purrstay/about/how-we-check.html
-https://shibu911.github.io/purrstay/about/price-method.html
-https://shibu911.github.io/purrstay/about/privacy.html
+Tools https://purrstay.vercel.app/tools/
+https://purrstay.vercel.app/tools/boarding-cost-calculator.html
+https://purrstay.vercel.app/tools/breed-match-quiz.html
+https://purrstay.vercel.app/tools/cat-age-calculator.html
+https://purrstay.vercel.app/tools/cat-name-generator.html
+https://purrstay.vercel.app/tools/daily-cat-puzzle.html
+https://purrstay.vercel.app/tools/food-portion-calculator.html
+https://purrstay.vercel.app/tools/grooming-price-calculator.html
+https://purrstay.vercel.app/tools/guess-the-breed.html
+https://purrstay.vercel.app/tools/holiday-care-calculator.html
+https://purrstay.vercel.app/tools/kitten-weight-calculator.html
+
+Regions https://purrstay.vercel.app/regions/
+https://purrstay.vercel.app/regions/england.html
+https://purrstay.vercel.app/regions/northern-ireland.html
+https://purrstay.vercel.app/regions/scotland.html
+https://purrstay.vercel.app/regions/wales.html
+
+About https://purrstay.vercel.app/about/
+https://purrstay.vercel.app/about/about-purrstay.html
+https://purrstay.vercel.app/about/accessibility.html
+https://purrstay.vercel.app/about/contact.html
+https://purrstay.vercel.app/about/how-we-check.html
+https://purrstay.vercel.app/about/price-method.html
+https://purrstay.vercel.app/about/privacy.html
