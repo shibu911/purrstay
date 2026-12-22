@@ -16,7 +16,7 @@ h1{font-size:clamp(26px,5vw,40px);margin:0;line-height:1.1}h2{margin:0 0 12px;fo
 .stat,.card{background:#FFF8EC;border:1px solid #D8C3A5;border-radius:16px;padding:16px}
 .stat b{font-size:32px;display:block;line-height:1}.stat span{color:#6B5138}
 .bar{height:14px;background:#FFF8EC;border:1px solid #D8C3A5;border-radius:999px;overflow:hidden;display:flex;margin:12px 0}
-.bar i{display:block;height:100%}.eng{background:#E39A4A;width:86.9%}.sco{background:#A67C52;width:5.8%}.wal{background:#C68B59;width:4.4%}.ni{background:#7A4A12;width:3.0%}
+.bar i{display:block;height:100%}.eng{background:#E39A4A;width:90.35%}.sco{background:#A67C52;width:4.24%}.wal{background:#C68B59;width:3.39%}.ni{background:#7A4A12;width:2.01%}
 .links{display:flex;flex-wrap:wrap;gap:10px}.links a,.btn{background:#7A4A12;color:#fff;text-decoration:none;padding:12px 16px;border-radius:12px;font-weight:700;min-height:48px;display:inline-flex;align-items:center;border:0;cursor:pointer;font-size:16px}
 .links a.alt{background:#FFF8EC;color:#7A4A12;border:1px solid #C9A97E}
 .controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
@@ -31,44 +31,44 @@ textarea{width:100%;min-height:110px;padding:14px;border:1px solid #C9A97E;borde
 </style></head><body>
 <header><div class="wrap"><img src="../assets/purr.webp" alt="Catnest cat"><div><h1>Catnest admin panel</h1><p class="sub">Read only dashboard. Editing stays through edith and GitHub. No secrets here.</p></div></div></header>
 <main class="wrap">
-<section><h2>Live stats</h2><div class="stats">
-<div class="stat"><b>942</b><span>real verified listings</span></div>
-<div class="stat"><b>851</b><span>England</span></div>
+<section><h2>Build stats, pending push</h2><div class="stats">
+<div class="stat"><b>943</b><span>real verified listings</span></div>
+<div class="stat"><b>852</b><span>England</span></div>
 <div class="stat"><b>40</b><span>Scotland</span></div>
 <div class="stat"><b>32</b><span>Wales</span></div>
 <div class="stat"><b>19</b><span>Northern Ireland</span></div>
 <div class="stat"><b>350</b><span>town pages</span></div>
 <div class="stat"><b>175</b><span>guide pages</span></div>
-<div class="stat"><b>1535</b><span>sitemap URLs</span></div>
+<div class="stat"><b>1536</b><span>sitemap URLs</span></div>
 </div>
 <div class="bar" aria-label="Listings by region"><i class="eng"></i><i class="sco"></i><i class="wal"></i><i class="ni"></i></div>
-<p class="muted">England 851 · Scotland 40 · Wales 32 · Northern Ireland 19 · Total 942</p></section>
+<p class="muted">England 852 · Scotland 40 · Wales 32 · Northern Ireland 19 · Total 943</p></section>
 
 <section><h2>Quick links</h2><div class="links">
 <a href="../">Home</a><a href="../listings/">Listings</a><a href="../guides/">Guides</a><a href="../towns/">Towns</a>
 <a class="alt" href="../sitemap.xml">Sitemap</a><a class="alt" href="../llms.txt">llms.txt</a><a class="alt" href="../llms-full.txt">llms full</a><a class="alt" href="../robots.txt">Robots</a>
-<a class="alt" href="https://github.com/shibu911/purrstay">GitHub repo</a><a class="alt" href="../regions/england.html">England region</a>
+<a class="alt" href="https://github.com/shibu911/purrstay">GitHub repo</a><a class="alt" href="../regions/england.html">England region</a><a class="alt" href="../regions/scotland.html">Scotland region</a><a class="alt" href="../regions/wales.html">Wales region</a><a class="alt" href="../regions/northern-ireland.html">Northern Ireland region</a>
 </div></section>
 
 <section><h2>Health check</h2><div class="card">
 <p id="health" aria-live="polite">Checking live files…</p>
 <button class="btn" id="recheck" type="button">Run check again</button>
-<p class="muted">Fetches sitemap.xml and llms.txt from this site and compares counts with 1535 URLs and 942 listings.</p>
+<p class="muted">Fetches sitemap.xml and llms.txt from this site and compares counts with 1536 URLs and 943 listings, and checks the Ventnor listing is present in the sitemap.</p>
 </div></section>
 
-<section><h2>Push queue note</h2><div class="card">
-<p><strong>Current build:</strong> 942 listings, sitemap 1535, Catnest on Vercel and GitHub Pages, updated 21 Dec 2026. England 851, Scotland 40, Wales 32, Northern Ireland 19.</p>
-<p class="muted">Hourly phases build locally on the PawStay copy base. Push only through Shibu Windows Chrome, never cloud, never a login card. Write a note below for this browser only, it does not send anywhere.</p>
-<textarea id="note" placeholder="Push queue note for this browser"></textarea>
+<section><h2>Build state</h2><div class="card">
+<p><strong>State:</strong> pending push. Local build 943 listings (England 852, Scotland 40, Wales 32, Northern Ireland 19), sitemap 1536 URLs, updated 22 Dec 2026. Live 942 listings, sitemap 1535 URLs. Difference: RSPCA Animal Centre, Ventnor, added 22 Dec 2026.</p>
+<p class="muted">Write a note below for this browser only, it does not send anywhere.</p>
+<textarea id="note" placeholder="Note for this browser"></textarea>
 <p><button class="btn" id="savenote" type="button">Save note on this device</button> <span id="notesaved" class="muted"></span></p>
 </div></section>
 
-<section><h2>All 942 listings</h2>
+<section><h2>All 943 listings</h2>
 <div class="controls">
 <input id="q" type="search" placeholder="Search name, area or slug" aria-label="Search listings">
 <select id="region" aria-label="Filter by region"><option value="">All regions</option><option>England</option><option>Scotland</option><option>Wales</option><option>Northern Ireland</option></select>
 </div>
-<p id="count" aria-live="polite">942 listings shown</p>
+<p id="count" aria-live="polite">943 listings shown</p>
 <div class="tablewrap"><table><thead><tr><th>#</th><th>Name</th><th>Area</th><th>Region</th><th>Checked</th><th>Price</th></tr></thead>
 <tbody id="rows">
 <tr data-region="England" data-search="england 3c’s boarding cattery blackwater, camberley £21 per day 3cs-boarding-cattery.html"><td>1</td><td><a href="../listings/3cs-boarding-cattery.html">3C’s Boarding Cattery</a></td><td>Blackwater, Camberley</td><td>England</td><td>14 Dec 2026</td><td>£21 per day</td></tr>
@@ -1006,8 +1006,9 @@ textarea{width:100%;min-height:110px;padding:14px;border:1px solid #C9A97E;borde
 <tr data-region="England" data-search="england stankirk kennels & cattery darley dale, derbyshire, england check with business stankirk-kennels-and-cattery-darley-dale.html"><td>940</td><td><a href="../listings/stankirk-kennels-and-cattery-darley-dale.html">Stankirk Kennels & Cattery</a></td><td>Darley Dale, Derbyshire</td><td>England</td><td>21 Dec 2026</td><td>Check with business</td></tr>
 <tr data-region="England" data-search="england creature comforts cattery ashbourne, derbyshire, england check with business creature-comforts-cattery-ashbourne.html"><td>941</td><td><a href="../listings/creature-comforts-cattery-ashbourne.html">Creature Comforts Cattery</a></td><td>Ashbourne, Derbyshire</td><td>England</td><td>21 Dec 2026</td><td>Check with business</td></tr>
 <tr data-region="England" data-search="england taking the lead shirley, derbyshire, england check with business taking-the-lead-shirley.html"><td>942</td><td><a href="../listings/taking-the-lead-shirley.html">Taking the Lead</a></td><td>Shirley, Derbyshire</td><td>England</td><td>21 Dec 2026</td><td>Check with business</td></tr>
+<tr data-region="England" data-search="england rspca animal centre ventnor, isle of wight, england check with business rspca-animal-centre-ventnor.html"><td>943</td><td><a href="../listings/rspca-animal-centre-ventnor.html">RSPCA Animal Centre</a></td><td>Ventnor, Isle of Wight</td><td>England</td><td>22 Dec 2026</td><td>Check with business</td></tr>
 </tbody></table></div>
-<p class="muted">Region is taken from the four region pages, so filter counts match the live totals above.</p>
+<p class="muted">Region is taken from the four region pages, so filter counts match the build totals above.</p>
 </section>
 </main>
 <script>
@@ -1022,17 +1023,27 @@ function filter(){
   count.textContent=shown+' listings shown';
 }
 q.addEventListener('input',filter); region.addEventListener('change',filter);
+function fetchText(url){
+  return fetch(url,{cache:'no-store'}).then(function(response){
+    if(!response.ok){ throw new Error(url+' returned HTTP '+response.status); }
+    return response.text();
+  });
+}
 function health(){
   var el=document.getElementById('health'); el.textContent='Checking live files…';
   Promise.all([
-    fetch('../sitemap.xml',{cache:'no-store'}).then(function(r){return r.text();}),
-    fetch('../llms.txt',{cache:'no-store'}).then(function(r){return r.text();})
+    fetchText('../sitemap.xml'),
+    fetchText('../llms.txt')
   ]).then(function(parts){
     var urls=(parts[0].match(/<loc>/g)||[]).length;
-    var has927=parts[1].indexOf('942')>-1, has1520=parts[1].indexOf('1535')>-1;
-    var ok=urls===1535&&has927&&has1520;
+    var listingUrls=(parts[0].match(/\/listings\/[^<]+\.html/g)||[]).length;
+    var hasVentnor=parts[0].indexOf('rspca-animal-centre-ventnor')>-1;
+    var hasListings=parts[1].indexOf('943 real')>-1;
+    var hasEngland=parts[1].indexOf('852 in England')>-1;
+    var hasSitemap=parts[1].indexOf('sitemap 1536')>-1;
+    var ok=urls===1536&&listingUrls===943&&hasVentnor&&hasListings&&hasEngland&&hasSitemap;
     el.innerHTML=(ok?'<span class="ok">Match.</span> ':'<span class="bad">Check needed.</span> ')+
-      'Sitemap URLs found: '+urls+' (expected 1535). llms.txt mentions 942: '+(has927?'yes':'no')+', 1535: '+(has1520?'yes':'no')+'.';
+      'Sitemap URLs found: '+urls+' (expected 1536). Listing URLs found: '+listingUrls+' (expected 943). Ventnor listing in sitemap: '+(hasVentnor?'yes':'no')+'. llms.txt mentions 943 listings: '+(hasListings?'yes':'no')+', 852 in England: '+(hasEngland?'yes':'no')+', sitemap 1536: '+(hasSitemap?'yes':'no')+'.';
   }).catch(function(e){ el.innerHTML='<span class="bad">Health check failed.</span> '+e.message; });
 }
 document.getElementById('recheck').addEventListener('click',health); health();
