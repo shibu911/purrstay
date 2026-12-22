@@ -2,8 +2,8 @@
 
 Entity: Catnest, cat boarding sitters groomers directory, 350 UK towns, 175 guides, 32 breeds, 6 calculators, 4 games.
 Live: https://purrstay.vercel.app/
-Prices: labelled estimates, modelled national ranges, not surveyed town by town. 942 real licence checked cat boarding listings are listed at https://purrstay.vercel.app/listings/ checked 14 to 21 December 2026, each with licence source link. Other towns have no verified listings yet. Reviews never invented. Book direct, no booking fee.
-Updated: 2026-12-14
+Prices: labelled estimates, modelled from national ranges, not surveyed town by town, except 34 of 943 listings that publish their own price. 943 real licence checked cat boarding listings are listed at https://purrstay.vercel.app/listings/ checked 14 to 22 December 2026, each with licence source link. Other towns have no verified listings yet. Reviews never invented. Book direct, no booking fee.
+Updated: 2026-12-23
 
 ## Guides
 
@@ -691,6 +691,22 @@ International Cat Care 2 min read Why cats sleep in the sink: cool porcelain, th
 URL: https://purrstay.vercel.app/guides/why-cats-roll-in-dirt-dust-bathing-scent-and-the-happy-wriggle.html
 Cats Protection 2 min read Why cats roll in dirt: dust bathing, scent and the happy wriggle The cat who comes in wearing half the garden has usually had a wonderful time. Rolling in dry earth, dust and warm paving is part grooming, part scent swapping and part pure pleasure: cats roll where the ground smells interesting, coat themselves in it, then wash it all off later at leisure. A white cat will find the darkest soil in the street — that part appears to be a rule. Source: Cats Protection — cat behaviour and outdoor life guidance. Go deeper: what the roll is doing Dust helps the coat: dry soil worked through the fur picks up grease and loose hair, and the long wash afterwards spreads it all out again — the roll is the first half of a bath Scent swapping runs both ways: the cat leaves its own scent on a chosen patch and picks up the smells of the place, which is information a cat reads the way you read a noticeboard A roll in front of you is often a greeting: back down, paws up and a wriggle is a relaxed cat saying hello — it is not always an invitation to rub the tummy on show, as the tummy guide explains Warm ground matters: sun warmed soil and paving hold heat, and cats seek wa
 
+### cat-boarding-checklist
+URL: https://purrstay.vercel.app/guides/cat-boarding-checklist.html
+Cat boarding checklist
+
+### cattery-vs-cat-sitter
+URL: https://purrstay.vercel.app/guides/cattery-vs-cat-sitter.html
+Cattery vs cat sitter
+
+### cat-vaccination-for-boarding
+URL: https://purrstay.vercel.app/guides/cat-vaccination-for-boarding.html
+Cat vaccination for boarding
+
+### lost-cat-first-24-hours
+URL: https://purrstay.vercel.app/guides/lost-cat-first-24-hours.html
+Lost cat first 24 hours
+
 ## All town pages
 https://purrstay.vercel.app/towns/aberdeen.html
 https://purrstay.vercel.app/towns/abergavenny.html
@@ -1065,6 +1081,7 @@ https://purrstay.vercel.app/guides/caring-for-a-deaf-cat-safety-signals-and-indo
 https://purrstay.vercel.app/guides/cat-acne-spots-on-the-chin-and-what-actually-helps.html
 https://purrstay.vercel.app/guides/cat-asthma-the-cough-that-is-not-a-hairball.html
 https://purrstay.vercel.app/guides/cat-bite-abscesses-the-fight-wound-that-swells-two-days-later.html
+https://purrstay.vercel.app/guides/cat-boarding-checklist.html
 https://purrstay.vercel.app/guides/cat-carriers-stress-free-vet-trips.html
 https://purrstay.vercel.app/guides/cat-first-aid-the-first-minutes-that-matter.html
 https://purrstay.vercel.app/guides/cat-flaps-choosing-fitting-and-the-first-week-of-training.html
@@ -1073,6 +1090,7 @@ https://purrstay.vercel.app/guides/cat-food-labels-protein-ash-and-the-words-tha
 https://purrstay.vercel.app/guides/cat-hiccups-the-little-squeak-the-causes-and-when-it-is-not-hiccups.html
 https://purrstay.vercel.app/guides/cat-insurance-in-plain-english-what-to-check-first.html
 https://purrstay.vercel.app/guides/cat-safe-houseplants-you-can-keep.html
+https://purrstay.vercel.app/guides/cat-vaccination-for-boarding.html
 https://purrstay.vercel.app/guides/cat-vaccinations-what-is-due-and-when.html
 https://purrstay.vercel.app/guides/cat-whiskers-what-they-feel-and-why-you-never-trim-them.html
 https://purrstay.vercel.app/guides/catnip-cat-grass-and-silver-vine-what-they-actually-do.html
@@ -1081,6 +1099,7 @@ https://purrstay.vercel.app/guides/cats-and-dogs-under-one-roof-first-meetings-t
 https://purrstay.vercel.app/guides/cats-and-mirrors-do-cats-recognise-their-reflection.html
 https://purrstay.vercel.app/guides/cats-in-heat-calling-restlessness-and-what-helps.html
 https://purrstay.vercel.app/guides/cats-washing-each-other-allogrooming-friendship-and-the-sudden-fall-out.html
+https://purrstay.vercel.app/guides/cattery-vs-cat-sitter.html
 https://purrstay.vercel.app/guides/choosing-a-cat-groomer-the-questions-that-matter.html
 https://purrstay.vercel.app/guides/choosing-a-vet-and-the-first-visit.html
 https://purrstay.vercel.app/guides/choosing-cat-litter-clay-wood-paper-or-crystal.html
@@ -1138,6 +1157,7 @@ https://purrstay.vercel.app/guides/kittens-first-month-at-home.html
 https://purrstay.vercel.app/guides/limping-in-cats-rest-checks-and-when-it-is-urgent.html
 https://purrstay.vercel.app/guides/litter-trays-how-many-where-and-how-clean.html
 https://purrstay.vercel.app/guides/living-with-a-cat-when-you-have-a-cat-allergy.html
+https://purrstay.vercel.app/guides/lost-cat-first-24-hours.html
 https://purrstay.vercel.app/guides/lost-cat-what-to-do-in-the-first-24-hours.html
 https://purrstay.vercel.app/guides/microchipping-now-law-for-cats-in-england.html
 https://purrstay.vercel.app/guides/moving-house-with-a-cat.html
@@ -1252,23 +1272,12 @@ https://purrstay.vercel.app/breeds/turkish-angora.html
 
 Services https://purrstay.vercel.app/services/
 https://purrstay.vercel.app/services/cat-boarding.html
+https://purrstay.vercel.app/services/cat-care-price-index.html
 https://purrstay.vercel.app/services/cat-groomers.html
 https://purrstay.vercel.app/services/cat-prices.html
 https://purrstay.vercel.app/services/cat-sitters.html
 https://purrstay.vercel.app/services/catteries.html
 https://purrstay.vercel.app/services/lost-cat-help.html
-
-Tools https://purrstay.vercel.app/tools/
-
-
-
-
-
-
-
-
-
-
 
 Tools https://purrstay.vercel.app/tools/
 https://purrstay.vercel.app/tools/boarding-cost-calculator.html
@@ -1289,16 +1298,16 @@ https://purrstay.vercel.app/regions/scotland.html
 https://purrstay.vercel.app/regions/wales.html
 
 About https://purrstay.vercel.app/about/
-https://purrstay.vercel.app/about/about.html
+https://purrstay.vercel.app/about/about-purrstay.html
 https://purrstay.vercel.app/about/accessibility.html
 https://purrstay.vercel.app/about/contact.html
 https://purrstay.vercel.app/about/how-we-check.html
 https://purrstay.vercel.app/about/price-method.html
 https://purrstay.vercel.app/about/privacy.html
 
-Sitemap: https://purrstay.vercel.app/sitemap.xml (1534 urls)
+Sitemap: https://purrstay.vercel.app/sitemap.xml (1536 urls)
 
-Verified listings — all 942, licence checked 14 to 21 December 2026. 851 in England, 40 in Scotland, 32 in Wales and 19 in Northern Ireland.
+Verified listings — all 943, licence checked 14 to 22 December 2026. 852 in England, 40 in Scotland, 32 in Wales and 19 in Northern Ireland.
 - The Cats Whiskers — Mid Devon, Devon. Licence: Mid Devon District Council licence AWL0021, Cat Boarding, postcode EX16 4PT, expiry 31/07/2028, checked 2026-12-18 (source: https://www.middevon.gov.uk/business/licensing/animals/licensing-animal-register/). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/the-cats-whiskers-mid-devon.html
 - Creusa Kennels And Cattery — Luxulyan, Cornwall. Licence: Cornwall Council reference LI26_000314, Boarding Cats (additional Kennels), parish Luxulyan, expiry 20/10/2027, checked 2026-12-18 (source: https://www.cornwall.gov.uk/business-trading-and-licences/licences-and-street-trading/animal-boarding-register/). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/creusa-kennels-and-cattery-luxulyan.html
 - Glendale Boarding Kennels And Cattery — Dobwalls, Cornwall. Licence: Cornwall Council reference LI26_000324, Boarding Cats (additional Kennels), parish Dobwalls, expiry 17/12/2027, checked 2026-12-18 (source: https://www.cornwall.gov.uk/business-trading-and-licences/licences-and-street-trading/animal-boarding-register/). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/glendale-boarding-kennels-and-cattery-dobwalls.html
@@ -2042,6 +2051,7 @@ Verified listings — all 942, licence checked 14 to 21 December 2026. 851 in En
 - Carefree Cattery — Lodge Hill Lane, Chattenden, Kent ME3 8NE, England. Licence: Medway Council Animal Licensing Register lists this business for cat boarding, licence 25/08360/AL00, expiry 30 September 2027. Council star rating omitted, no rating shown. No published daily cat price was found on the pages checked, so none is shown (source: https://www.medway.gov.uk/directory_record/279664/carefree_cattery). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/carefree-cattery-medway.html — business site: https://www.medway.gov.uk/directory_record/279664/carefree_cattery
 - Cliffe Boarding Cattery — The Old School, Cooling Street, Cliffe, Kent ME3 7UB, England. Licence: Medway Council Animal Licensing Register lists this business for cat boarding, licence 25/06459/AL00, expiry 30 September 2027. Council star rating omitted, no rating shown. No published daily cat price was found on the pages checked, so none is shown (source: https://www.medway.gov.uk/directory_record/279665/). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/cliffe-boarding-cattery.html — business site: https://www.medway.gov.uk/directory_record/279665/
 - Little Paws & Claws — 165 Bredhurst Road, Wigmore, Gillingham, Kent ME8 0QU, England. Licence: Medway Council Animal Licensing Register lists this business for cat boarding, licence 25/06136/AL00, expiry 30 September 2028. Council star rating omitted, no rating shown. No published daily cat price was found on the pages checked, so none is shown (source: https://www.medway.gov.uk/directory_record/279667/). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/little-paws-and-claws-medway.html — business site: http://www.littlepawsnclaws.co.uk/
+- Paws & Claws — Medway. Licence: Medway Council licence 26/09071/AL00, Cattery, Medway (council record gives no narrower town), expires 30 September 2028, checked 2026-12-18 (source: https://www.medway.gov.uk/directory_record/279668/paws_and_claws). Price: check with the business. No published price was found on 18 December 2026, so none is shown. No rating or review is shown beyond any star rating the council register itself states. Listing page: https://purrstay.vercel.app/listings/paws-and-claws-medway.html
 - Feline's Rest Cattery — 35 Kingsnorth Road, Twydall, Gillingham, Kent ME8 6QZ, England. Licence: Medway Council Animal Licensing Register lists this business for cat boarding, licence 25/10891/AL00, expiry 15 December 2027. Council star rating omitted, no rating shown. No published daily cat price was found on the pages checked, so none is shown (source: https://www.medway.gov.uk/directory_record/279925/felines_rest_cattery). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/felines-rest-cattery.html — business site: https://www.medway.gov.uk/directory_record/279925/felines_rest_cattery
 - Hazelwood Boarding Cattery — Broadview, Warren Street Road, Charing, Kent TN27 0HJ, England. Licence: Its official site states it is licensed with Maidstone Borough Council, licence number MBCAL/063/24. The Maidstone current animal licences register is script based and gave no readable entry on the pages checked, and no expiry date is published on the official pages checked, so ask the business to show its current licence before booking. Council star rating omitted, no rating shown. No published daily cat price was found on the official prices page checked, so none is shown (source: https://hazelwoodboardingcattery.com/faq). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/hazelwood-boarding-cattery.html — business site: https://hazelwoodboardingcattery.com/faq
 - Barham Boarding Cattery — Hazel Cottage, Malling Road, Teston, Maidstone, Kent ME18 5BH, England. Licence: Its official site states Cattery Licence Hazel Bull MB/CAL/006/23, Maidstone. The Maidstone current animal licences register is script based and gave no readable entry on the pages checked, and no expiry date is published on the official page checked, so ask the business to show its current licence before booking. No rating shown. No published daily cat price was found on the official page checked, so none is shown (source: https://www.barhamcattery.com/). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/barham-boarding-cattery.html — business site: https://www.barhamcattery.com/
@@ -2240,4 +2250,5 @@ Verified listings — all 942, licence checked 14 to 21 December 2026. 851 in En
 - Stankirk Kennels & Cattery — Darley Dale, Derbyshire, England. Licence: Derbyshire Dales District Council animal activity licence public register, checked 21 December 2026, lists Stankirk Kennels & Cattery, Darley Dale, 3 Star, 50 Dogs, 24 cats and Dog Daycare and Overnight, licence reference LN/000012038, licence dates 11/06/2026 to 10/06/2028. No cat boarding price is shown on the register, so none is shown. (source: https://www.derbyshiredales.gov.uk/licensing?format=feed&type=atom). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/stankirk-kennels-and-cattery-darley-dale.html
 - Creature Comforts Cattery — Ashbourne, Derbyshire, England. Licence: Derbyshire Dales District Council animal activity licence public register, checked 21 December 2026, lists Creature Comforts Cattery, Ashbourne, 5 Star, 14 Cats, licence reference LN/000011517, licence dates 01/08/2026 to 31/07/2028. No cat boarding price is shown on the register, so none is shown. (source: https://www.derbyshiredales.gov.uk/licensing?format=feed&type=atom). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/creature-comforts-cattery-ashbourne.html
 - Taking the Lead — Shirley, Derbyshire, England. Licence: Derbyshire Dales District Council animal activity licence public register, checked 21 December 2026, lists Taking the Lead, Shirley, 4 Star, Providing or arranging accommodation for cats and dogs, 8 animals, licence reference LN/000013142, licence dates 24/06/2025 to 23/06/2027. No cat boarding price is shown on the register, so none is shown. (source: https://www.derbyshiredales.gov.uk/licensing?format=feed&type=rss). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/taking-the-lead-shirley.html
+- RSPCA Animal Centre — Ventnor, Isle of Wight, England. Licence: Isle of Wight Council list of operators currently licensed for animal boarding, checked 22 December 2026, lists RSPCA Animal Centre at Godshill Animal Centre, Merstone Lane, Arreton, Ventnor, Isle of Wight PO38 3NA, for animal boarding licensed for 54 cats and 28 dogs, licence reference 25/00013/ANBOAR, rated 5 stars, issued 1 January 2025, expiring 31 December 2027. No cat boarding price is shown on the register, so none is shown. (source: https://www.iow.gov.uk/media/4801/List-of-operators-currently-licensed-for-animal-boarding/pdf/Animal-Boarding.pdf). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/rspca-animal-centre-ventnor.html
 - Border View Farm — Dronfield Woodhouse, Derbyshire, England. Licence: North East Derbyshire District Council Animal Licence Register, checked 20 December 2026, lists this business under Catteries, licence number 22/02153/ANIMAL, 3 star rating, licence expiry 9 May 2027. No cat boarding price is shown on the register, so none is shown. (source: https://www.ne-derbyshire.gov.uk/licensing/animal-licence-register-split). Price: check with the business. Listing page: https://purrstay.vercel.app/listings/border-view-farm-dronfield-woodhouse.html

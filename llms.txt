@@ -3,23 +3,22 @@
 > Cat boarding, cat sitters and cat groomers in 350 UK towns, with 175 cat care guides, 32 breed guides, 6 free calculators and 4 games.
 
 Live site: https://purrstay.vercel.app/
+Updated: 2026-12-23
 
-Prices are labelled estimates, modelled from national ranges, not surveyed town by town. 942 real licence checked cat boarding listings are listed at https://purrstay.vercel.app/listings/ checked 14 to 21 December 2026, each with licence source link. 851 in England, 40 in Scotland, 32 in Wales and 19 in Northern Ireland. Other towns have no verified listings yet. Reviews are never invented. Book direct with the business or sitter, no booking fee.
+Price estimates are labelled as estimates and modelled from national ranges, not surveyed town by town. Exception: 34 of 943 listings publish their own price. 943 real licence checked cat boarding listings are listed at https://purrstay.vercel.app/listings/ checked 14 to 22 December 2026, each with licence source link. 852 in England, 40 in Scotland, 32 in Wales and 19 in Northern Ireland. Other towns have no verified listings yet. Reviews are never invented. Book direct with the business or sitter, no booking fee.
 
 ## Main sections
 - Boarding by town: https://purrstay.vercel.app/#boarding
 - Groomers by town: https://purrstay.vercel.app/#groomers
 - Costs and compare: https://purrstay.vercel.app/#costs
-- Guides: https://purrstay.vercel.app/#guides
+- Guides: https://purrstay.vercel.app/guides/
 - Find everything: https://purrstay.vercel.app/#find
 - Lost cat help: https://purrstay.vercel.app/#lost
 - FAQ: https://purrstay.vercel.app/#faq
 - Towns hub: https://purrstay.vercel.app/towns/
 - London: https://purrstay.vercel.app/towns/london.html
 - Full text for AI: https://purrstay.vercel.app/llms-full.txt
-Updated: 2026-12-14
-- Guides hub: https://purrstay.vercel.app/guides/
-- All 350 town pages and 175 guide pages live 2026-12-13, sitemap 1535 urls.
+- All 350 town pages and 175 guide pages live 2026-12-13, sitemap 1536 urls.
 
 Breeds hub https://purrstay.vercel.app/breeds/
 https://purrstay.vercel.app/breeds/abyssinian.html
@@ -63,18 +62,6 @@ https://purrstay.vercel.app/services/cat-prices.html
 https://purrstay.vercel.app/services/cat-sitters.html
 https://purrstay.vercel.app/services/catteries.html
 https://purrstay.vercel.app/services/lost-cat-help.html
-
-Tools https://purrstay.vercel.app/tools/
-
-
-
-
-
-
-
-
-
-
 
 Tools https://purrstay.vercel.app/tools/
 https://purrstay.vercel.app/tools/boarding-cost-calculator.html
