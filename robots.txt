@@ -23,3 +23,7 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://purrstay.vercel.app/sitemap.xml
+Sitemap: https://purrstay.vercel.app/sitemap-core.xml
+Sitemap: https://purrstay.vercel.app/sitemap-listings.xml
+Sitemap: https://purrstay.vercel.app/sitemap-guides.xml
+Sitemap: https://purrstay.vercel.app/sitemap-towns.xml

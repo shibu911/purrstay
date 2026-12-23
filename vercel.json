@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/purrstay.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:dir(listings|towns|guides|regions|breeds|services|tools|about)/index.html",
+      "destination": "/:dir/",
+      "permanent": true
+    }
+  ]
+}
