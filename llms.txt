@@ -3,9 +3,9 @@
 > Cat boarding, cat sitters and cat groomers in 350 UK towns, with 175 cat care guides, 32 breed guides, 6 free calculators and 4 games.
 
 Live site: https://purrstay.vercel.app/
-Updated: 2026-12-23
+Updated: 2026-12-24
 
-Price estimates are labelled as estimates and modelled from national ranges, not surveyed town by town. Exception: 34 of 954 listings publish their own price. 954 real licence checked cat boarding listings are listed at https://purrstay.vercel.app/listings/ checked 14 to 23 December 2026, each with licence source link. 861 in England, 42 in Scotland, 32 in Wales and 19 in Northern Ireland. Other towns have no verified listings yet. Reviews are never invented. Book direct with the business or sitter, no booking fee.
+Price estimates are labelled as estimates and modelled from national ranges, not surveyed town by town. Exception: 34 of 955 listings publish their own price. 955 real licence checked cat boarding listings are listed at https://purrstay.vercel.app/listings/ checked 14 to 24 December 2026, each with licence source link. 862 in England, 42 in Scotland, 32 in Wales and 19 in Northern Ireland. Other towns have no verified listings yet. Reviews are never invented. Book direct with the business or sitter, no booking fee.
 
 ## Main sections
 - Boarding by town: https://purrstay.vercel.app/#boarding
@@ -18,7 +18,7 @@ Price estimates are labelled as estimates and modelled from national ranges, not
 - Towns hub: https://purrstay.vercel.app/towns/
 - London: https://purrstay.vercel.app/towns/london.html
 - Full text for AI: https://purrstay.vercel.app/llms-full.txt
-- All 350 town pages and 175 guide pages live 2026-12-13. Main sitemap 1251 urls, with segmented sitemaps for core pages, listings, guides and towns with listings. Zero listing town pages stay live and reachable from the towns hub but are left out of the sitemap.
+- All 350 town pages and 175 guide pages live 2026-12-13. Main sitemap 1252 urls, with segmented sitemaps for core pages, listings, guides and towns with listings. Zero listing town pages stay live and reachable from the towns hub but are left out of the sitemap.
 
 Breeds hub https://purrstay.vercel.app/breeds/
 https://purrstay.vercel.app/breeds/abyssinian.html
